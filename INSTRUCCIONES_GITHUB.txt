@@ -1,0 +1,14 @@
+HUELLAS QUE SALVAN — PUBLICACIÓN EN GITHUB PAGES
+Integrantes: Camila Martínez García y Fernando Castañeda Domínguez
+
+1. Abre https://github.com/new con la cuenta fcastaneda008-boop.
+2. Repositorio: huellas-que-salvan-ebc. Visibility: Public. Crea el repositorio.
+3. Descomprime Huellas_que_Salvan_PARA_GITHUB.zip.
+4. En el repositorio, selecciona Add file > Upload files o “uploading an existing file”.
+5. Arrastra TODO EL CONTENIDO DESCOMPRIMIDO (index.html, otras páginas y carpeta assets) al área de carga. No arrastres el ZIP como archivo aislado.
+6. Confirma “Commit changes”.
+7. Settings > Pages > Build and deployment: Deploy from a branch; Branch main, folder /(root). Presiona Save.
+8. Espera la confirmación que muestre GitHub; abre “Visit site” y comprueba enlaces y fotos.
+9. Copia la URL REAL del sitio y agrégala al informe ejecutivo final antes de subirlo a Moodle.
+
+Versión pública de demostración: NO guarda reportes, NO cobra tarjetas, NO hace reservas reales. Los registros SQLite siguen disponibles solamente en la versión local app_local/ incluida en la entrega final.
